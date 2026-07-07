@@ -1,11 +1,11 @@
-env/
+e
+nv/
 __pycache__/
 *.pyc
-*.pkl
-*.csv
 .DS_Store
 .streamlit/
 *.egg-info/
 dist/
 build/
 .pytest_cache/
+
